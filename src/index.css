@@ -1,9 +1,5 @@
 @import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 * {
   font-family: "Space Grotesk", sans-serif;
 }
@@ -13,4 +9,5 @@ body {
   padding: 0;
   box-sizing: border-box;
   overflow-x: hidden;
+  font-family: "Space Grotesk", sans-serif;
 }
