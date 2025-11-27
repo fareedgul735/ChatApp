@@ -1,3 +1,4 @@
+import { FiLogIn } from "react-icons/fi";
 import CustomButton from "../../../components/buttons/CustomButton";
 
 const LandingPage = () => {
@@ -5,7 +6,8 @@ const LandingPage = () => {
     <div className="w-full">
       <section className="max-w-7xl mx-auto px-6 py-24 text-center">
         <h1 className="text-5xl font-bold text-slate-900">
-          The Fastest & Cleanest Real-Time Chat App
+          The <span className="text-green-500">Fastest</span> & Cleanest
+          Real-Time <span className="text-green-500">Chat App</span>{" "}
         </h1>
 
         <p className="text-lg text-slate-600 mt-6 max-w-2xl mx-auto">
@@ -13,10 +15,12 @@ const LandingPage = () => {
           designed to elevate your chatting experience.
         </p>
 
-        <div className="mt-10">
-          <button className="px-8 py-3 bg-blue-600 text-white rounded-xl text-lg font-medium hover:bg-blue-700 transition">
-            Get Started
-          </button>
+        <div className="mt-10 flex justify-center items-center">
+          <CustomButton
+            icon={<FiLogIn />}
+            value={"Get Started"}
+            className="!text-center"
+          />
         </div>
       </section>
 
@@ -31,7 +35,7 @@ const LandingPage = () => {
           </p>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white rounded-xl p-6 border-l-4 border-blue-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 border-l-4 border-green-600 shadow-sm">
               <h3 className="text-xl font-semibold text-slate-900">
                 Real-Time Messaging
               </h3>
@@ -40,7 +44,7 @@ const LandingPage = () => {
               </p>
             </div>
 
-            <div className="bg-white rounded-xl p-6 border-l-4 border-indigo-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 border-l-4 border-green-600 shadow-sm">
               <h3 className="text-xl font-semibold text-slate-900">
                 Secure & Encrypted
               </h3>
@@ -49,7 +53,7 @@ const LandingPage = () => {
               </p>
             </div>
 
-            <div className="bg-white rounded-xl p-6 border-l-4 border-teal-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 border-l-4 border-green-600 shadow-sm">
               <h3 className="text-xl font-semibold text-slate-900">
                 Clean Modern UI
               </h3>
@@ -72,7 +76,7 @@ const LandingPage = () => {
           </p>
 
           <div className="space-y-6">
-            <div className="bg-white rounded-xl p-6 border-l-4 border-indigo-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 border-l-4 border-green-600 shadow-sm">
               <h3 className="text-lg font-semibold text-slate-900">
                 Is this chat app free?
               </h3>
@@ -81,7 +85,7 @@ const LandingPage = () => {
               </p>
             </div>
 
-            <div className="bg-white rounded-xl p-6 border-l-4 border-blue-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 border-l-4 border-green-600 shadow-sm">
               <h3 className="text-lg font-semibold text-slate-900">
                 Can I use it on mobile?
               </h3>
@@ -113,8 +117,9 @@ const LandingPage = () => {
             communication.
           </p>
 
-          <div className="mt-8">
+          <div className="mt-8 flex justify-center items-center">
             <CustomButton
+              icon={<FiLogIn />}
               value={"Create Your Account"}
               className="!text-center"
             />
