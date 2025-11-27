@@ -5,7 +5,7 @@ const ButtonStyling =
 const CustomButton = ({ onClick, className = ButtonStyling, value, icon }) => {
   return (
     <div>
-      <Button onClick={onClick} className={className}>
+      <Button onClick={onClick} className={ButtonStyling || className}>
         {value}
         {icon}
       </Button>
